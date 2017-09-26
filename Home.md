@@ -1,4 +1,4 @@
-This project hosts Check Formats for Gnucash, that are:
+This project hosts Check Formats for [Gnucash](https://www.gnucash.org/), that are:
 * Compliant with Canadian Payment Association Standard 006 [CPA 006 standard in PDF](https://www.payments.ca/sites/default/files/standard_006_complete.pdf)
 * Compatible with [Asap Cheques Selection of Printable Checks](https://www.asap-cheques.com/computer-cheques).
 
