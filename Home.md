@@ -20,3 +20,6 @@ I found the best way to determine them are to measure the distances on the chequ
 
 Keep in mind when printing to select a date format that the only date formats allowed by CPA are ISO (yyyymmdd), mmddyy, and ddmmyy.  You can have seperators as "-" or  "." but not "/".  I prefer to use a custom date format "yyyymmdd" with no spaces.
 
+Refer to Gnucash for information on where to store the .chk files on your system.
+
+Happy check writing.
